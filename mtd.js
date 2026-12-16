@@ -3,7 +3,7 @@ function kelompok1() {
 }
 
 function home() {
-    window.location.href = "website_mtd.html"
+    window.location.href = "index.html"
 }
 
 function kuis() {
