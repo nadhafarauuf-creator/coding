@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Kelompok</title>
+    <link rel="stylesheet" href="mtd.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Website Kelompok</h1>
+        <p>Selamat Datang di Website Kami</p>
+    </header>
+
+    <!-- Menu Navigasi -->
+    <nav>
+        <a href="#" onclick="home()">Home</a>
+        <a href="#" onclick="kelompok1()">Materi</a>
+        <a href="#" onclick="contoh()">Contoh Soal</a>
+        <a href="#" onclick="kuis()">Kuis</a>
+        <a href="#" onclick="kalkulator()">Kalkulator</a>
+         <a href="#" onclick="vidio()">Vidio Pembelajaran</a>
+    </nav>
+
+
+    <!-- Kelompok 1 -->
+    <div class="container" id="kelompok1">
+        <h2>MATERI</h2>
+        <h4>Proposisi</h4>
+        <p>Proposisi adalah pernyataan atau kalimat deklaratif yang bernilai benar atau salah, tetapi tidak kedua-duanya. Proposisi menjadi dasar utama dalam penalaran logika, perancangan algoritma dan ilmu komputer.</p>
+
+            <p>Proposisi Atomik (tunggal) contoh: p dan q</p>
+
+            <p>Proposisi Majemuk (kombinasi) contoh dari p dengan q</p>
+ <h4>Jenis-jenis proposisi logika</h4>
+  <table border="5" cellpadding="15" cellspacing="0">
+        <tr>
+            <th>Implikasi</th>
+            <th>Jika... Maka</th>
+            <th class="simbol">⇒</th>
+        </tr>
+
+        <tr>
+            <td>Konjungsi</td>
+            <td>Dan</td>
+            <td class="simbol">∧</td>
+        </tr>
+
+        <tr>
+            <td>Disjungsi</td>
+            <td>Atau</td>
+            <td class="simbol">∨</td>
+        </tr>
+
+        <tr>
+            <td>Negasi</td>
+            <td>Tidak</td>
+            <td class="simbol">~</td>
+        </tr>
+
+        <tr>
+            <td>Biimplikasi</td>
+            <td>Jika dan hanya jika/tetapi</td>
+            <td class="simbol">↔</td>
+        </tr>
+    </table>
+    <h4>> Konjungsi</h4>
+    <p>p = Hari ini hujan</p>
+
+<p>q = Pakaian diangkat dari jemuran</p>
+
+<p>p ∧ q = Hari ini hujan dan pakaian diangkat dari jemuran</p>
+<table border="1" cellpadding="10" cellspacing="0">
+    <tr>
+        <th>p</th>
+        <th>q</th>
+        <th>p ∧ q</th>
+    </tr>
+    <tr><td>B</td><td>B</td><td>B</td></tr>
+    <tr><td>B</td><td>S</td><td>S</td></tr>
+    <tr><td>S</td><td>B</td><td>S</td></tr>
+    <tr><td>S</td><td>S</td><td>S</td></tr>
+</table>
+<h3>> Disjungsi</h3>
+<p>p = Hari ini hujan</p>
+
+<p>q = Pakaian diangkat dari jemuran</p>
+
+<p>p ∨ q = Hari ini hujan atau pakaian diangkat dari jemuran</p>
+<table border="1" cellpadding="10" cellspacing="0">
+    <tr>
+        <th>p</th>
+        <th>q</th>
+        <th>p ∨ q</th>
+    </tr>
+    <tr><td>B</td><td>B</td><td>B</td></tr>
+    <tr><td>B</td><td>S</td><td>B</td></tr>
+    <tr><td>S</td><td>B</td><td>B</td></tr>
+    <tr><td>S</td><td>S</td><td>S</td></tr>
+</table>
+
+<h3>> Negasi</h3>
+
+<p>p = Hari ini hujan</p>
+
+<table border="1" cellpadding="10" cellspacing="0">
+    <tr>
+        <th>p</th>
+        <th>~p</th>
+    </tr>
+    <tr><td>B</td><td>S</td></tr>
+    <tr><td>S</td><td>B</td></tr>
+</table>
+
+<h3>> Implikasi</h3>
+
+<p>p = Nilai 100</p>
+<p>q = Ayah belikan motor</p>
+
+<table border="1" cellpadding="10" cellspacing="0">
+    <tr>
+        <th>p</th>
+        <th>q</th>
+        <th>p → q</th>
+    </tr>
+    <tr><td>B</td><td>B</td><td>B</td></tr>
+    <tr><td>B</td><td>S</td><td>S</td></tr>
+    <tr><td>S</td><td>B</td><td>B</td></tr>
+    <tr><td>S</td><td>S</td><td>B</td></tr>
+</table>
+
+<h3>> Biimplikasi</h3>
+
+<p>p = Kita kenyang</p>
+<p>q = Kita makan</p>
+
+<table border="1" cellpadding="10" cellspacing="0">
+    <tr>
+        <th>p</th>
+        <th>q</th>
+        <th>p ↔ q</th>
+    </tr>
+    <tr><td>B</td><td>B</td><td>B</td></tr>
+    <tr><td>B</td><td>S</td><td>S</td></tr>
+    <tr><td>S</td><td>B</td><td>S</td></tr>
+    <tr><td>S</td><td>S</td><td>B</td></tr>
+</table>
+<h4>Operator</h4>
+<p>Operator matematika diskrit adalah tanda yang digunakan untuk mengkombinasi proposisi Atomik (tunggal) untuk menghasilkan proposisi majemuk.</p>
+<h4>Tabel Kebenaran</h4>
+<p>Tabel kebenaran dalam matematika diskrit adalah
+tabel yang menampilkan seluruh nilai kebenaran
+dari proposal majemuk yang disusun dari
+proposisi atomik.</p>
+<h4>Implikasi</h4>
+<p>Implikasi adalah pernyataan majemuk yang menghubungkan dua proposisi
+dengan bentuk “Jika (p). maka (q) “ditulis (p → q). Proposisi (p) disebut
+antesenden (hipotesis) dan (q) disebut konsekuensi (kesimpulan). Implikasi
+hanya bernilai salah jika (p) bernilai benar tetapi (q) bernilai salah. Selain itu,
+jika (p) salah, implikasi otomatis bernilai benar.</p>
+<h3>Tabel Kebenaran Implikasi (p → q)</h3>
+ <p>Contoh:</p>
+
+<p>p: Hari ini hujan (Benar)</p>
+<p>q: Jalanan basah (Benar)</p>
+<p>p → q: Jika hari ini hujan, maka
+jalanan basah. (Benar)</p>
+
+<table border="1" cellpadding="10" cellspacing="0">
+    <tr>
+        <th>p</th>
+        <th>q</th>
+        <th>p → q</th>
+    </tr>
+
+    <tr>
+        <td>Benar (B)</td>
+        <td>Benar (B)</td>
+        <td>Benar (B)</td>
+    </tr>
+
+    <tr>
+        <td>Benar (B)</td>
+        <td>Salah (S)</td>
+        <td>Salah (S)</td>
+    </tr>
+
+    <tr>
+        <td>Salah (S)</td>
+        <td>Benar (B)</td>
+        <td>Benar (B)</td>
+    </tr>
+
+    <tr>
+        <td>Salah (S)</td>
+        <td>Salah (S)</td>
+        <td>Benar (B)</td>
+    </tr>
+</table>
+
+
+
+
+
+    </div>
+    <footer>
+        <p>Copyright 2026 - Website Kelompok</p>
+    </footer>
+    <script src="mtd.js"></script>
+
+</body>
+</html>

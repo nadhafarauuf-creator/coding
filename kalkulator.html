@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Kelompok</title>
+    <link rel="stylesheet" href="mtd.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Website Kelompok</h1>
+        <p>Selamat Datang di Website Kami</p>
+    </header>
+
+    
+    <nav>
+        <a href="#" onclick="home()">Home</a>
+        <a href="#" onclick="kelompok1()">Materi</a>
+        <a href="#" onclick="contoh()">Contoh Soal</a>
+        <a href="#" onclick="kuis()">Kuis</a>
+        <a href="#" onclick="kalkulator()">Kalkulator</a>
+         <a href="#" onclick="vidio()">Vidio Pembelajaran</a>
+    </nav>
+
+   
+    <div class="container" id="home">
+        <h2>KALKULATOR</h2>
+        <form>
+        <input type="number" class="input" id="angka1" placeholder="angka 1">
+        <input type="number" class="input" id="angka2" placeholder="angka 2"><br><br>
+        <input type="number" class="input" id="hasil" placeholder="Hasil" readonly><br><br>
+        <button type="button" onclick="tambah()" class="button"> + </button>
+        <button type="button" onclick="kurang()" class="button"> - </button>
+        <button type="button" onclick="bagi()" class="button"> / </button>
+        <button type="button" onclick="modulus()" class="button">%</button>
+        <button type="button" onclick="kali()" class="button"> x </button><br><br>
+        <button type="button" onclick="hitung()" class="button">HITUNG</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>Copyright 2026 - Website Kelompok</p>
+    </footer>
+    <script src="mtd.js"></script>
+
+</body>
+</html>
